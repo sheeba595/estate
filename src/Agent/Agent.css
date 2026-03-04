@@ -1,0 +1,45 @@
+.agent{
+    
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 40px;
+   margin-left: 50px;
+}
+
+.agent input{
+    height: 50px;
+    width: 600px;
+    border-radius: 10px;
+    font-size: 18px;
+    padding: 10px;
+    font-weight: 600;
+    box-shadow: 0 2px 8px grey;
+    border: none;
+}
+#city{
+    width: 1300px;
+}
+.images{
+    display: flex;
+    width: 1500px;
+ 
+    justify-content: space-around;
+    padding: 20px;
+    
+  
+}
+.img{
+ padding: 10px;
+}
+.agent-img{
+    height: 200px;
+    width: 230px;
+    object-fit: contain;
+}
+.h2{
+    margin-left: 80px;
+}
+.img p{
+    font-size: 16px;
+}

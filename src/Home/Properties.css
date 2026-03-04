@@ -1,0 +1,36 @@
+.section-2{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    height: 350px;
+
+}
+.section-2 h1{
+       margin-left: 80px;
+}
+.property{
+    display: flex;
+    justify-content: space-around;
+}
+.prop-img{
+    height: 200px;
+    width: 300px;
+    object-fit: cover;
+    box-shadow:  0 0 5px black;
+    border-radius: 10px;
+}
+.prop{
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.prop p{
+text-align: left;
+}
+.prop .black{
+    text-shadow: 0 0 2px grey;
+}
+.prop .grey{
+    color: grey;
+    text-shadow: 0 0 2px lightgray;}

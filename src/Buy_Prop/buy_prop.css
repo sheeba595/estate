@@ -1,0 +1,47 @@
+
+.buy-prop{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 40px;
+   
+}
+.img-buy{
+    height: 200px;
+    width: 300px;
+    
+}
+ .cente{
+    margin-right: 100px;
+ }
+.cen{
+    text-align: left;
+}
+.buy-images{
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+}
+.buy-img{
+    height: 300px;
+    width: 350px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding:20px;
+    line-height: 1.5;
+}
+.buy-img p{
+font-size: 12px;
+}
+
+.pagination{
+    margin-left:600px;
+}
+.buy-prop .select{
+    display: flex;
+    gap:30px;
+    
+}
+.select select{
+    font-weight: 600;
+}

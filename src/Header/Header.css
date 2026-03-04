@@ -1,0 +1,33 @@
+header{
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 0 5px lightgray;
+    position: sticky;
+    background-color: #e5e8eb;
+    top:0;
+    z-index:999;
+    width: 100%;
+     
+}
+header .menu{
+    width: 800px;
+     display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+header .menu a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+.view{
+    background-color: #024cf8;
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+ 

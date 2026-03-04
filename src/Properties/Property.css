@@ -1,0 +1,64 @@
+.main-1{
+   padding: 40px;
+   display: flex;
+   flex-direction: column;
+   gap: 15px;
+}
+.main-text{
+    text-align: left;
+    font-weight: 600;
+}
+.main-img{
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+  
+    border-radius: 10px;
+}
+.buttons{
+    display: flex;
+    gap:50px;
+}
+.contact a{
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+.visit{
+    color: black;
+    background-color: white;
+    height: 40px;
+    width: 150px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px grey;
+    display: flex;
+    font-weight: 600;
+    align-items: center;
+    justify-content: center;
+}
+.table{
+    display: flex;
+    padding: 20px;
+    line-height: 1.5;
+
+}
+.right p,.left p {
+    font-size: 15px;
+    text-align: left;
+}
+
+.main-1 ul{
+    padding: 10px;
+    list-style-type: square;
+    line-height: 1.5;
+    margin-left: 20px;
+}
+.main-1 ul li::marker{
+    color: blue;
+    height: 40px;
+    width: 40px;
+    border-radius: 10px;
+}
+#para{
+    text-align: left;
+}

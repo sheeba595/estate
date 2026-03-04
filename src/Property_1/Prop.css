@@ -1,0 +1,31 @@
+.sale{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.select{
+    display: flex;
+    gap:20px;
+
+}
+.select select{
+    width: 150px;
+}
+.sale-images{
+    display: grid;
+    grid-template-rows: repeat(2,270px);
+    grid-template-columns: repeat(4,350px);
+    gap:20px;
+}
+.saleimg{
+    height: 200px;
+    width: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.sale-img{
+    text-align: center;
+ border-radius:10px;
+    border: 1px solid black;
+}

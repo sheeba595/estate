@@ -1,0 +1,28 @@
+.parts{
+    display: flex;
+    justify-content: space-around;
+    font-size: 18px;
+}
+.parts a{
+    text-decoration: none;
+    color: black;
+}
+.icons{
+    margin: auto;
+    width: 200px;
+    display: flex;
+    font-size: 25px;
+    justify-content: space-between;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+}
+footer{
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 10px;
+  height: 150px;
+  background-color: #c5d2ed;
+}

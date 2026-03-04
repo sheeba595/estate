@@ -1,0 +1,42 @@
+ .contact-info{
+    margin-left: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+ }
+.contact-info input{
+    height: 50px;
+    width: 600px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    box-shadow: 0 0 2px grey;
+    border: none;
+    padding: 10px;
+}
+textarea{
+    height: 80px;
+    width: 600px;
+    box-shadow: 0 0 2px grey;
+    border-radius: 10px;
+}
+.contact-info button{
+    color: white;
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 18px;
+}
+.contact-info .table{
+    display: flex;
+ padding: 0px;
+    gap:60px;
+}
+.contact-info .table .left{
+    width: 300px;;
+}

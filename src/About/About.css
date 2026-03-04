@@ -1,0 +1,15 @@
+.about{
+  padding: 60px;
+    width: 1500px;
+    line-height: 2;
+}
+.about p{
+    text-align: left;
+    font-size: 18px;
+     
+  
+}
+.about ul{
+    padding: 20px;
+    list-style: "- ";
+}

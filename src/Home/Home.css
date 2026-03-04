@@ -1,0 +1,49 @@
+.section-1{
+    background:url("/Depth 6, Frame 0.jpg");
+    height: 650px;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: contain;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;justify-content: center;
+    gap:20px;
+    align-items: center;
+   text-align: center;
+}
+.section-1 h1{
+    font-size: 50px;
+    color: white;
+    letter-spacing: 1.2px;
+}
+.section-1 p{
+    color: white;
+    font-size: 18px;
+}
+.section-1 .search p{
+    color: grey;
+}
+.section-1 .search {
+    background-color: white;
+    height: 50px;
+    width: 600px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+   padding: 10px;
+}
+.section-1 .search button{
+    background-color: #024cf8;
+    height: 40px;
+    display: flex;
+    justify-content: center
+    ;
+    align-items: center;
+    color: white;
+    width: 100px;
+    font-size: 18px;
+    border-radius: 10px;
+    border: none;
+}
